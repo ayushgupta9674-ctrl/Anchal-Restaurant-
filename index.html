@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anchal Restaurant — Digital Menu</title>
+  <meta name="description" content="Explore the digital menu of Anchal Restaurant. Fresh food, great taste, affordable prices. Scan our QR code to browse beverages, snacks, pasta, lunch, dinner and signature combos." />
+  <meta name="theme-color" content="#0F5132" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="hero" id="top">
+    <div class="hero__decoration"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">আঁচল রেস্টুরেন্ট</h1>
+      <p class="hero__tagline">Fresh Food &bull; Great Taste &bull; Affordable Price</p>
+      <div class="hero__divider">
+        <span></span>
+        <svg class="hero__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== STICKY SEARCH & TABS ===================== -->
+  <div class="sticky-bar" id="stickyBar">
+    <div class="container">
+      <!-- Search -->
+      <div class="search-wrapper">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" class="search-input" placeholder="Search menu items..." autocomplete="off" />
+        <button class="search-clear hidden" id="searchClear" aria-label="Clear search">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <!-- Category Tabs -->
+      <nav class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-target="beverages">Beverages</button>
+        <button class="tab" data-target="sandwich">Sandwich</button>
+        <button class="tab" data-target="maggi">Five Minute Delights</button>
+        <button class="tab" data-target="snacks">Crunchy Bites</button>
+        <button class="tab" data-target="pasta">Pasta</button>
+        <button class="tab" data-target="lunch">Lunch</button>
+        <button class="tab" data-target="dinner">Dinner</button>
+        <button class="tab" data-target="combos">Signature Combos</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===================== MENU SECTIONS ===================== -->
+  <main class="menu container" id="menuContainer">
+
+    <!-- No Results -->
+    <div class="no-results hidden" id="noResults">
+      <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+      <p>No items found for "<span id="noResultsTerm"></span>"</p>
+    </div>
+
+    <!-- BEVERAGES -->
+    <section class="menu-section" id="beverages">
+      <div class="section-header">
+        <h2 class="section-title">Beverages</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-name="Milk Tea (Small)"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Milk Tea <span class="item-variant">(Small)</span></span></div><span class="item-price">₹15</span></div>
+        <div class="menu-card" data-name="Milk Tea (Large)"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Milk Tea <span class="item-variant">(Large)</span></span></div><span class="item-price">₹25</span></div>
+        <div class="menu-card" data-name="Black Tea"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Black Tea</span></div><span class="item-price">₹20</span></div>
+        <div class="menu-card" data-name="Lemon Tea"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Lemon Tea</span></div><span class="item-price">₹25</span></div>
+        <div class="menu-card" data-name="Black Coffee"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Black Coffee</span></div><span class="item-price">₹25</span></div>
+        <div class="menu-card" data-name="Coffee with Milk"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Coffee with Milk</span></div><span class="item-price">₹35</span></div>
+        <div class="menu-card popular-card" data-name="Salted Lassi"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Salted Lassi</span><span class="badge-popular">Popular</span></div><span class="item-price">₹45</span></div>
+        <div class="menu-card popular-card" data-name="Sweet Lassi"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Sweet Lassi</span><span class="badge-popular">Popular</span></div><span class="item-price">₹45</span></div>
+        <div class="menu-card" data-name="Masala Cold Drinks"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Masala Cold Drinks</span></div><span class="item-price">₹40</span></div>
+        <div class="menu-card popular-card" data-name="Cold Coffee"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Cold Coffee</span><span class="badge-popular">Popular</span></div><span class="item-price">₹50</span></div>
+        <div class="menu-card" data-name="Aerated Water"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Aerated Water</span></div><span class="item-price price-mrp">As Per MRP</span></div>
+        <div class="menu-card" data-name="Mineral Water"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Mineral Water</span></div><span class="item-price price-mrp">As Per MRP</span></div>
+      </div>
+    </section>
+
+    <!-- SANDWICH -->
+    <section class="menu-section" id="sandwich">
+      <div class="section-header">
+        <h2 class="section-title">Sandwich</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card popular-card" data-name="Chicken Sandwich"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Sandwich</span><span class="badge-popular">Popular</span></div><span class="item-price">₹100</span></div>
+        <div class="menu-card popular-card" data-name="Cheese Chicken Sandwich"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Cheese Chicken Sandwich</span><span class="badge-popular">Popular</span></div><span class="item-price">₹110</span></div>
+        <div class="menu-card" data-name="Veg Sandwich"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Sandwich</span></div><span class="item-price">₹80</span></div>
+        <div class="menu-card" data-name="Butter Toast"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Butter Toast</span></div><span class="item-price">₹40</span></div>
+        <div class="menu-card" data-name="Egg Sandwich"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Sandwich</span></div><span class="item-price">₹90</span></div>
+      </div>
+    </section>
+
+    <!-- FIVE MINUTE DELIGHTS (Maggi & Noodles) -->
+    <section class="menu-section" id="maggi">
+      <div class="section-header">
+        <h2 class="section-title">Five Minute Delights</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-name="Veg Maggi Regular"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Maggi <span class="item-variant">(Regular)</span></span></div><span class="item-price">₹45</span></div>
+        <div class="menu-card popular-card" data-name="Veg Maggi Fried"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Maggi <span class="item-variant">(Fried)</span></span><span class="badge-popular">Popular</span></div><span class="item-price">₹55</span></div>
+        <div class="menu-card" data-name="Egg Maggi Regular"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Maggi <span class="item-variant">(Regular)</span></span></div><span class="item-price">₹50</span></div>
+        <div class="menu-card" data-name="Egg Maggi Fried"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Maggi <span class="item-variant">(Fried)</span></span></div><span class="item-price">₹70</span></div>
+        <div class="menu-card" data-name="Egg Chicken Maggi Regular"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Chicken Maggi <span class="item-variant">(Regular)</span></span></div><span class="item-price">₹80</span></div>
+        <div class="menu-card" data-name="Egg Chicken Maggi Fried"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Chicken Maggi <span class="item-variant">(Fried)</span></span></div><span class="item-price">₹95</span></div>
+        <div class="menu-card" data-name="Veg Noodles"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Noodles</span></div><span class="item-price">₹70</span></div>
+        <div class="menu-card" data-name="Egg Noodles"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Noodles</span></div><span class="item-price">₹90</span></div>
+        <div class="menu-card popular-card" data-name="Mixed Noodles"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Mixed Noodles</span><span class="badge-popular">Popular</span></div><span class="item-price">₹120</span></div>
+      </div>
+    </section>
+
+    <!-- CRUNCHY BITES (Snacks) -->
+    <section class="menu-section" id="snacks">
+      <div class="section-header">
+        <h2 class="section-title">Crunchy Bites</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-name="Veg Pakora"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Pakora <span class="item-variant">(8 pcs)</span></span></div><span class="item-price">₹80</span></div>
+        <div class="menu-card" data-name="Chicken Pakora"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Pakora <span class="item-variant">(8 pcs)</span></span></div><span class="item-price">₹100</span></div>
+        <div class="menu-card popular-card" data-name="French Fries"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">French Fries</span><span class="badge-popular">Popular</span></div><span class="item-price">₹70</span></div>
+        <div class="menu-card popular-card" data-name="Chicken Fried Momos"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Fried Momos <span class="item-variant">(6 pcs)</span></span><span class="badge-popular">Popular</span></div><span class="item-price">₹110</span></div>
+        <div class="menu-card" data-name="Chicken Fried Momos in Sauce"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Fried Momos in Sauce <span class="item-variant">(6 pcs)</span></span></div><span class="item-price">₹130</span></div>
+        <div class="menu-card" data-name="Chicken Steamed Momos"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Steamed Momos <span class="item-variant">(6 pcs)</span></span></div><span class="item-price">₹90</span></div>
+        <div class="menu-card" data-name="Veg Steamed Momos"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Steamed Momos <span class="item-variant">(6 pcs)</span></span></div><span class="item-price">₹80</span></div>
+        <div class="menu-card" data-name="Extra Soup"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Extra Soup</span></div><span class="item-price">₹40</span></div>
+      </div>
+    </section>
+
+    <!-- PASTA -->
+    <section class="menu-section" id="pasta">
+      <div class="section-header">
+        <h2 class="section-title">Pasta</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card popular-card" data-name="White Sauce Pasta Veg"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">White Sauce Pasta <span class="item-variant">(Veg)</span></span><span class="badge-popular">Popular</span></div><span class="item-price">₹120</span></div>
+        <div class="menu-card" data-name="White Sauce Pasta Non-Veg"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">White Sauce Pasta <span class="item-variant">(Non-Veg)</span></span></div><span class="item-price">₹140</span></div>
+        <div class="menu-card" data-name="Red Sauce Pasta Veg"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Red Sauce Pasta <span class="item-variant">(Veg)</span></span></div><span class="item-price">₹110</span></div>
+        <div class="menu-card" data-name="Red Sauce Pasta Non-Veg"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Red Sauce Pasta <span class="item-variant">(Non-Veg)</span></span></div><span class="item-price">₹130</span></div>
+        <div class="menu-card" data-name="Mixed Sauce Pasta Veg"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Mixed Sauce Pasta <span class="item-variant">(Veg)</span></span></div><span class="item-price">₹130</span></div>
+        <div class="menu-card" data-name="Mixed Sauce Pasta Non-Veg"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Mixed Sauce Pasta <span class="item-variant">(Non-Veg)</span></span></div><span class="item-price">₹150</span></div>
+        <div class="menu-card" data-name="Extra Cheese"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Extra Cheese</span></div><span class="item-price">₹15</span></div>
+      </div>
+    </section>
+
+    <!-- LUNCH -->
+    <section class="menu-section" id="lunch">
+      <div class="section-header">
+        <h2 class="section-title">Lunch</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-name="Veg Thali"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg Thali</span></div><span class="item-price">₹60</span></div>
+        <div class="menu-card" data-name="Egg Thali"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Thali</span></div><span class="item-price">₹80</span></div>
+        <div class="menu-card" data-name="Fish Thali"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Fish Thali</span></div><span class="item-price">₹90</span></div>
+        <div class="menu-card popular-card" data-name="Chicken Thali"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Thali <span class="item-variant">(2 pcs)</span></span><span class="badge-popular">Popular</span></div><span class="item-price">₹100</span></div>
+        <div class="menu-card" data-name="Omelette"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Omelette</span></div><span class="item-price">₹25</span></div>
+        <div class="menu-card" data-name="Extra Rice"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Extra Rice</span></div><span class="item-price">₹10</span></div>
+      </div>
+    </section>
+
+    <!-- DINNER -->
+    <section class="menu-section" id="dinner">
+      <div class="section-header">
+        <h2 class="section-title">Dinner</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card" data-name="Plain Roti"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Plain Roti</span></div><span class="item-price">₹6</span></div>
+        <div class="menu-card" data-name="Butter Roti"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Butter Roti</span></div><span class="item-price">₹8</span></div>
+        <div class="menu-card" data-name="Laccha Paratha"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Laccha Paratha</span></div><span class="item-price">₹15</span></div>
+        <div class="menu-card popular-card" data-name="Chicken Kosha"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken Kosha</span><span class="badge-popular">Popular</span></div><span class="item-price price-mrp">Ask Staff</span></div>
+        <div class="menu-card" data-name="Chana Masala"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Chana Masala</span></div><span class="item-price price-mrp">Ask Staff</span></div>
+        <div class="menu-card" data-name="Egg Tadka"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Egg Tadka</span></div><span class="item-price price-mrp">Ask Staff</span></div>
+        <div class="menu-card" data-name="Plain Tadka"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Plain Tadka</span></div><span class="item-price price-mrp">Ask Staff</span></div>
+      </div>
+    </section>
+
+    <!-- SIGNATURE COMBOS -->
+    <section class="menu-section" id="combos">
+      <div class="section-header">
+        <h2 class="section-title">Signature Combos</h2>
+        <span class="section-count"></span>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card combo-card popular-card" data-name="Cheese Chicken Sandwich + French Fries"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Cheese Chicken Sandwich + French Fries</span><span class="badge-popular">Popular</span></div><span class="item-price">₹135</span></div>
+        <div class="menu-card combo-card popular-card" data-name="Cheese Chicken Sandwich + French Fries + Coffee"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Cheese Chicken Sandwich + French Fries + Coffee</span><span class="badge-popular">Popular</span></div><span class="item-price">₹175</span></div>
+        <div class="menu-card combo-card" data-name="Cheese Chicken Sandwich + Small Aerated Drink"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Cheese Chicken Sandwich + Small Aerated Drink</span></div><span class="item-price">₹150</span></div>
+        <div class="menu-card combo-card" data-name="Veg Noodles + Chilli Chicken"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Veg Noodles + Chilli Chicken <span class="item-variant">(4 pcs)</span></span></div><span class="item-price">₹135</span></div>
+        <div class="menu-card combo-card" data-name="Mixed Noodles + Chilli Chicken"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Mixed Noodles + Chilli Chicken</span></div><span class="item-price">₹179</span></div>
+        <div class="menu-card combo-card" data-name="Veg White Sauce Pasta + Coffee"><div class="card-left"><span class="badge-veg veg"></span><span class="item-name">Veg White Sauce Pasta + Coffee</span></div><span class="item-price">₹159</span></div>
+        <div class="menu-card combo-card" data-name="Chicken White Sauce Pasta + Coffee"><div class="card-left"><span class="badge-veg nonveg"></span><span class="item-name">Chicken White Sauce Pasta + Coffee</span></div><span class="item-price">₹179</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__brand">
+        <h3>আঁচল রেস্টুরেন্ট</h3>
+        <p class="footer__tagline">Fresh Food &bull; Great Taste &bull; Affordable Price</p>
+      </div>
+      <div class="footer__info">
+        <div class="footer__item">
+
+        </div>
+        <div class="footer__item">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+9185839 33735">+91 85839 33735</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Anchal Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
